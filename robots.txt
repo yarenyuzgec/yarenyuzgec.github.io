@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yarenyuzgec.github.io/sitemap.xml
