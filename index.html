@@ -7,6 +7,7 @@
 <meta name="description" content="Yaren Yüzgeç, architecture student in Istanbul. Projects, manifesto and readings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#141313);--ink:light-dark(#111,#f1efed);--soft:light-dark(#5d5a58,#aaa5a1);--line:light-dark(#111,#f1efed);--clay:#a8452f;--wine:#6f1b1e;--slate:#525c72;--g:clamp(16px,3.4vw,52px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -32,7 +33,7 @@ figcaption{font-size:14px;color:var(--soft);padding-top:10px}
 <style>
 .top{background:var(--clay);color:#fff;min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:space-between}
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding-block:20px}
-.bar h1{font-size:17px;font-weight:600;line-height:44px}
+.bar{align-items:center}.bar h1{font-size:21px;font-weight:600}.bar h1 a{display:flex;align-items:center;gap:14px}
 .bar nav{display:flex;flex-wrap:wrap;gap:0 24px}
 .bar a{line-height:44px;text-decoration:none}.bar a:hover{text-decoration:underline}
 .lead{font-size:clamp(28px,3.7vw,50px);line-height:1.12;letter-spacing:-.015em;font-weight:400;max-width:21em;padding-block:clamp(28px,5vw,72px)}
@@ -46,7 +47,7 @@ figcaption{font-size:14px;color:var(--soft);padding-top:10px}
 </style>
 <header class="top" id="top">
   <div class="bar pad">
-    <h1>Yaren Yüzgeç</h1>
+    <h1><a href="#top"><img src="logo-w.svg" alt="" width="52" height="52">Yaren Yüzgeç</a></h1>
     <nav aria-label="Main"><a href="#work">Work</a><a href="#manifestos">Three manifestos</a><a href="#manifesto">My manifesto</a><a href="#thinking">Thinking</a><a href="#about">About</a></nav>
   </div>
   <p class="lead pad">I study architecture in Istanbul. My projects begin in section, at the point where someone has to move from one level to the next.</p>
@@ -239,7 +240,7 @@ dt{color:var(--soft)}
 </style>
 <footer id="about" class="pad">
   <div>
-    <h3>Yaren Yüzgeç</h3>
+    <h3 style="display:flex;align-items:center;gap:14px"><img class="ink" src="logo.svg" alt="" width="52" height="52">Yaren Yüzgeç</h3>
     <p>Architecture student at Yıldız Technical University, Istanbul.</p>
     <p><a href="#top">Back to top</a></p>
   </div>
