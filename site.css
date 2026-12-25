@@ -125,3 +125,7 @@ dialog.view{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;pa
 .mb{padding-top:clamp(24px,3vw,48px)!important}
 @media(max-width:860px){.board{grid-template-columns:repeat(3,1fr)}.moves{grid-template-columns:1fr 1fr}}
 .rr{display:grid;grid-template-columns:5fr 4fr 3fr;gap:var(--gap);align-items:end}@media(max-width:860px){.rr{grid-template-columns:1fr}}
+.atm{display:grid;grid-template-columns:7fr 5fr;gap:clamp(10px,1.2vw,18px)}.atm img{height:100%;object-fit:cover}.atm img:nth-child(3){order:4}
+.stack{margin-top:10px}.stack li{padding-block:9px;border-top:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}
+@media(max-width:860px){.atm{grid-template-columns:1fr}}
+.atm3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(10px,1.2vw,18px)}.atm3 img{aspect-ratio:4/5;object-fit:cover}@media(max-width:860px){.atm3{grid-template-columns:1fr}.atm3 img{aspect-ratio:4/3}}
