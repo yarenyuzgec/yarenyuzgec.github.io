@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yaren Yüzgeç</title>
+<meta name="description" content="Yaren Yüzgeç, architecture student in Istanbul. Projects, manifesto and readings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141313);--ink:light-dark(#111,#f1efed);--soft:light-dark(#5d5a58,#aaa5a1);--line:light-dark(#111,#f1efed);--clay:#a8452f;--wine:#6f1b1e;--slate:#525c72;--g:clamp(16px,3.4vw,52px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Schibsted Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,figure,ol,dl,dd{margin:0}
+h2{font-weight:500;font-size:clamp(32px,4.2vw,52px);line-height:1.05;letter-spacing:-.015em}
+h3{font-weight:500;font-size:21px;line-height:1.25}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+figcaption{font-size:14px;color:var(--soft);padding-top:10px}
+.pad{padding-inline:var(--g)}
+.draw img{width:100%}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ink{filter:invert(1)}}
+:root[data-theme=dark] .ink{filter:invert(1)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--clay);color:#fff;min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:space-between}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;padding-block:20px}
+.bar h1{font-size:17px;font-weight:600;line-height:44px}
+.bar nav{display:flex;flex-wrap:wrap;gap:0 24px}
+.bar a{line-height:44px;text-decoration:none}.bar a:hover{text-decoration:underline}
+.lead{font-size:clamp(28px,3.7vw,50px);line-height:1.12;letter-spacing:-.015em;font-weight:400;max-width:21em;padding-block:clamp(28px,5vw,72px)}
+.strip{overflow-x:auto;scrollbar-width:none}
+.strip div{display:flex;min-width:980px}
+.strip a{display:block;text-decoration:none}
+.strip img{width:100%}
+.strip span{display:block;border-top:1px solid #fff;font-size:15px;padding:12px 8px 22px 0}
+.strip a:first-child span{padding-left:var(--g)}
+.strip a:hover span{text-decoration:underline}
+</style>
+<header class="top" id="top">
+  <div class="bar pad">
+    <h1>Yaren Yüzgeç</h1>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#manifestos">Three manifestos</a><a href="#manifesto">My manifesto</a><a href="#thinking">Thinking</a><a href="#about">About</a></nav>
+  </div>
+  <p class="lead pad">I study architecture in Istanbul. My projects begin in section, at the point where someone has to move from one level to the next.</p>
+  <div class="strip" tabindex="0" aria-label="Sections of three projects drawn at one scale">
+    <div>
+      <a href="#wellness" style="flex:2700"><img src="strip-1-w.svg" alt="Section of the wellness centre"><span>Wellness centre</span></a>
+      <a href="#museum" style="flex:6800"><img src="strip-2-w.svg" alt="Section of the fashion museum"><span>Fashion museum, Bakırköy</span></a>
+      <a href="#memory" style="flex:6620"><img src="strip-3-w.svg" alt="Section of the urban memory centre"><span>Urban memory centre, Üsküdar. All three at the same scale</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+<style>
+.pair{display:grid;grid-template-columns:1fr 1fr}
+.pair>.photo img{width:100%;height:100%;object-fit:cover}
+.pair>.plan{display:grid;place-items:center;padding:clamp(20px,4vw,64px)}
+.pair>.plan img{width:100%;max-height:78vh;object-fit:contain}
+.about-p{display:grid;grid-template-columns:5fr 4fr 3fr;gap:24px clamp(24px,4vw,64px);padding-block:clamp(36px,5vw,72px)}
+.about-p p+p{margin-top:.9em}
+dl{font-size:15px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-content:start}
+dt{color:var(--soft)}
+.band{color:#fff;padding-block:clamp(28px,5vw,80px)}
+.band figcaption{color:#fff}
+.project+.project{margin-top:clamp(56px,8vw,128px)}
+.trio{display:grid;grid-template-columns:4fr 8fr;gap:clamp(12px,1.6vw,24px);align-items:end}
+@media(max-width:860px){.pair,.about-p,.trio{grid-template-columns:1fr}.pair>.photo{aspect-ratio:4/3}}
+</style>
+<section id="work">
+
+<article class="project" id="wellness">
+  <div class="pair">
+    <figure class="photo"><img src="wellness-entrance.jpg" alt="Entrance of the wellness centre: white volume with a tall louvred stair window and brick path"></figure>
+    <figure class="plan draw"><img class="ink" src="wellness-plan.svg" alt="Ground floor plan with garden between Bahtiyar and Dilhayat streets"></figure>
+  </div>
+  <div class="about-p pad">
+    <h2>Wellness centre</h2>
+    <div>
+      <p>Yoga, pilates, physiotherapy, a psychologist, a dietitian and a small café share one house on a sloping corner plot.</p>
+      <p>The two halves of the building sit half a storey apart, so the stair touches a new room every nine steps. It stands behind timber louvres at the centre of the street front and lights the whole house.</p>
+    </div>
+    <dl><dt>Studio</dt><dd>Architectural Design 2</dd><dt>Site</dt><dd>Bahtiyar and Dilhayat streets</dd><dt>Read with</dt><dd><a href="#kahn">Kahn, Order is</a></dd><dt>Levels</dt><dd>−3.15, −1.57, 0.00, +1.57, +3.15, +4.72</dd></dl>
+  </div>
+  <figure class="band pad draw" style="background:var(--clay)"><img src="wellness-section-w.svg" alt="Long section through the split levels and the central stair"><figcaption>Section A–A. Studios on the left, consulting rooms on the right, the stair between them.</figcaption></figure>
+</article>
+
+<article class="project" id="museum">
+  <figure><img src="museum-pergola.jpg" alt="Court of the fashion museum: red cylinder, ateliers and pergola" style="width:100%;min-height:240px;max-height:86vh;object-fit:cover"></figure>
+  <div class="about-p pad">
+    <h2>Fashion museum</h2>
+    <div>
+      <p>The rings of a tree became the plan of a museum. Visitors enter at the ground and climb a slow spiral ramp through the decades of dress, from the 1900s upward.</p>
+      <p>The ramp is one of four pieces around a paved court. Ateliers, a hall with a catwalk and a café keep the making of clothes next to the showing of them, and an archive with a dehumidified room lies below.</p>
+    </div>
+    <dl><dt>Studio</dt><dd>Architectural Design 3</dd><dt>Site</dt><dd>Kartaltepe, Bakırköy, 5300 m²</dd><dt>Read with</dt><dd><a href="#mendelsohn">Mendelsohn, Dynamics and function</a></dd><dt>Ramp</dt><dd>5–6% slope around a hydraulic lift</dd></dl>
+  </div>
+  <div class="pair">
+    <figure class="plan draw"><img class="ink" src="museum-plan.svg" alt="Ground floor plan: round museum, ateliers, hall and café around a court"></figure>
+    <figure class="photo"><img src="museum-air.jpg" alt="View from above over the roofs to the red cylinder"></figure>
+  </div>
+  <figure class="band pad draw" style="background:var(--wine)"><img src="museum-section-w.svg" alt="Section through ateliers and the spiral ramp"><figcaption>Section C–C. Flat floors for working, a rising floor for looking.</figcaption></figure>
+  <figure><img src="museum-court.jpg" alt="The red cylinder, the café roof and the pergola from above" style="width:100%;min-height:200px;object-fit:cover"></figure>
+  <div class="trio pad" style="padding-top:clamp(28px,4vw,56px)">
+    <figure><img src="museum-red.jpg" alt="Court paving in red, black and white" style="width:100%"><figcaption>The court, paved in red, black and white</figcaption></figure>
+    <figure class="draw"><img class="ink" src="museum-west.svg" alt="Elevation with vertical cladding following the slope of the ramp"><figcaption>The bands of the cladding follow the slope of the ramp behind them.</figcaption></figure>
+  </div>
+</article>
+
+<article class="project" id="memory">
+  <figure class="band pad draw" style="background:var(--slate)"><img src="memory-street-w.svg" alt="Street elevation: new buildings between existing houses and a timber house"><figcaption>Evliya Hoca Street. The timber house in front stays, and the new buildings stand behind it.</figcaption></figure>
+  <div class="about-p pad">
+    <h2>Urban memory centre</h2>
+    <div>
+      <p>A place in Üsküdar where a neighbourhood keeps its own record. One building holds the memory ateliers, a small library and a closed archive. The other holds working timber and stone workshops, so the record includes how things are made.</p>
+      <p>Between them the ground climbs in planted terraces and open stairs from the lower street to the upper one. Someone who has no business with the archive can still walk through it on the way home.</p>
+    </div>
+    <dl><dt>Studio</dt><dd>2025–26 fall term</dd><dt>Site</dt><dd>Mimar Sinan, Üsküdar</dd><dt>Read with</dt><dd><a href="#ungers">Gieselmann and Ungers, Towards a new architecture</a></dd><dt>Ground</dt><dd>+11.00 at the lower street, +20.00 at the upper</dd></dl>
+  </div>
+  <div class="pad" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,64px);align-items:end">
+    <figure class="draw"><img class="ink" src="memory-plan.svg" alt="Ground level plan of both buildings and the ramped garden"><figcaption>Ground level, +14.00</figcaption></figure>
+    <figure class="draw"><img class="ink" src="memory-slope.svg" alt="Side elevation following the slope of the street"><figcaption style="margin-bottom:clamp(28px,4vw,56px)">The slope, from the apartment blocks down to the timber house</figcaption><img class="ink" src="memory-section.svg" alt="Section from the lower street to the upper street"><figcaption>Section B–B</figcaption></figure>
+  </div>
+</article>
+</section>
+
+<style>
+#manifestos{margin-top:clamp(64px,9vw,144px)}
+.intro{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(24px,4vw,64px);padding-bottom:clamp(40px,6vw,88px)}
+.intro p{margin-top:18px;max-width:30em}
+.intro ol{list-style:none;padding:0;border-top:1px solid var(--line)}
+.intro li{border-bottom:1px solid var(--line)}
+.intro li a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding-block:16px;text-decoration:none;font-size:clamp(23px,2.6vw,36px);line-height:1.15;letter-spacing:-.01em}
+.intro li a:hover{text-decoration:underline}
+.intro li span{font-size:16px;letter-spacing:0;color:var(--soft)}
+#manifestos article{color:#fff;padding-block:clamp(40px,6vw,96px)}
+.head{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(24px,4vw,64px);align-items:end}
+.head h3{font-size:clamp(38px,5.6vw,80px);line-height:1;letter-spacing:-.025em}
+.head img{width:100%;max-height:460px;object-fit:contain;object-position:right bottom}
+.by{font-size:clamp(18px,1.6vw,22px);line-height:1.35;margin-top:18px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,64px);margin-top:clamp(28px,4vw,56px);border-top:1px solid #fff;padding-top:20px}
+.cols h4{margin:0 0 10px;font-size:17px;font-weight:600}
+.cols p+p{margin-top:.8em}
+@media(max-width:860px){.intro,.head,.cols{grid-template-columns:1fr}.head img{object-position:left bottom}}
+</style>
+<section id="manifestos">
+  <div class="intro pad">
+    <div><h2>Three manifestos I chose</h2><p>From <cite>Programs and Manifestoes on 20th-Century Architecture</cite>, edited by Ulrich Conrads. I read each one beside a project of mine.</p></div>
+    <ol>
+      <li><a href="#kahn">Order is <span>Louis I. Kahn, 1960</span></a></li>
+      <li><a href="#mendelsohn">Dynamics and function <span>Erich Mendelsohn, 1923</span></a></li>
+      <li><a href="#ungers">Towards a new architecture <span>Gieselmann and Ungers, 1960</span></a></li>
+    </ol>
+  </div>
+  <article id="kahn" class="pad" style="background:var(--clay)">
+    <div class="head"><div><h3>Order is</h3><p class="by">Louis I. Kahn, 1960</p></div><img src="wellness-plan-w.svg" alt="Wellness centre plan with its axes"></div>
+    <div class="cols">
+      <div><h4>What it says</h4><p>Design is “form-making in order”. Kahn asks three questions of a building: its nature says why it exists, its order says what it is, and only then does design say how.</p><p>Order does not promise beauty. The same order can give very different buildings.</p></div>
+      <div><h4>Why I chose it</h4><p>It gives a quiet plan its defence. A regular grid can look like a lack of ideas. Kahn puts the idea in the order itself.</p></div>
+      <div><h4>In my project</h4><p>Five axes one way, four the other, and ordinary rooms between them. The order is the half-storey shift: once it was set, the stair, the light and the place of each room followed.</p><p><a href="#wellness">See the wellness centre</a></p></div>
+    </div>
+  </article>
+  <article id="mendelsohn" class="pad" style="background:var(--wine)">
+    <div class="head"><div><h3>Dynamics and function</h3><p class="by">Erich Mendelsohn, 1923</p></div><img src="museum-west-w.svg" alt="Fashion museum elevation with sloping bands"></div>
+    <div class="cols">
+      <div><h4>What it says</h4><p>Dynamics is not the motion of machines. It is the play of forces inside material and structure, held still in a mass.</p><p>Function alone is too dry and dynamics alone loses control. A building needs both.</p></div>
+      <div><h4>Why I chose it</h4><p>A curved building is easy to accuse of being only a shape. Mendelsohn gives a test for it: the curve has to come from a force that is really there.</p></div>
+      <div><h4>In my project</h4><p>The force is the visitor climbing. The ramp rises at 5–6%, and the cladding outside is cut by bands at the same slope. The cylinder stands still and shows a movement.</p><p><a href="#museum">See the fashion museum</a></p></div>
+    </div>
+  </article>
+  <article id="ungers" class="pad" style="background:var(--slate)">
+    <div class="head"><div><h3>Towards a new architecture</h3><p class="by">Reinhard Gieselmann and Oswald Mathias Ungers, 1960</p></div><img src="memory-slope-w.svg" alt="The slope in Üsküdar from the apartment blocks to the timber house"></div>
+    <div class="cols">
+      <div><h4>What it says</h4><p>Architecture enters a reality that is layered, grown and already shaped. Its work is to fit into what exists, to set points of focus and to heighten the place.</p></div>
+      <div><h4>Why I chose it</h4><p>It speaks of the new without asking for an empty site. In Üsküdar there is no empty site: every plot already has a neighbour, a slope and a history.</p></div>
+      <div><h4>In my project</h4><p>The slope, the timber house and the street line were there before me. I put the new buildings behind the old house and used the height between two streets as the public space.</p><p><a href="#memory">See the urban memory centre</a></p></div>
+    </div>
+  </article>
+</section>
+
+<style>
+#manifesto{background:var(--bg);color:var(--ink);padding-block:clamp(48px,8vw,128px)}
+#manifesto>p{font-size:clamp(20px,2vw,26px);line-height:1.35;max-width:30em;margin-top:24px}
+#manifesto ol{list-style:none;padding:0;margin-top:clamp(36px,6vw,88px);border-top:1px solid var(--line)}
+#manifesto li{display:grid;grid-template-columns:5fr 5fr 2fr;gap:10px clamp(24px,4vw,64px);padding-block:clamp(20px,2.4vw,34px);border-bottom:1px solid var(--line)}
+#manifesto h3{font-size:clamp(23px,2.3vw,32px);line-height:1.15;letter-spacing:-.01em}
+#manifesto li a{font-size:15px}
+@media(max-width:860px){#manifesto li{grid-template-columns:1fr}}
+</style>
+<section id="manifesto" class="pad">
+  <h2>My manifesto: between two levels</h2>
+  <p>I drew three buildings before I noticed that I had been drawing the same thing. Each time, the part I cared about was the part that is usually left over: the stair, the ramp, the steps between two streets.</p>
+  <ol>
+    <li><h3>Start with the section.</h3><p>Before the plan is settled I want to know how a person gets from the lowest floor to the highest, and what they see on the way.</p><a href="#wellness">Wellness centre</a></li>
+    <li><h3>A stair is a room.</h3><p>It deserves daylight, width and a reason to stop. If it only answers the fire code, I have wasted the best part of the building.</p><a href="#wellness">Wellness centre</a></li>
+    <li><h3>Keep the slope.</h3><p>A slope is the first thing a site tells me. Levelling it is a way of not listening.</p><a href="#memory">Urban memory centre</a></li>
+    <li><h3>Let the plan be regular, so that one thing can be free.</h3><p>Columns, axes and rooms that work may repeat. That calm is what allows a single ramp to turn.</p><a href="#museum">Fashion museum</a></li>
+    <li><h3>The facade reports what is behind it.</h3><p>A ramp, a workshop and an office do not live the same way, and the street should be able to tell.</p><a href="#museum">Fashion museum</a></li>
+    <li><h3>Draw the neighbours first.</h3><p>The houses already on the street go on the sheet before mine does. My building has to find its height among them.</p><a href="#memory">Urban memory centre</a></li>
+    <li><h3>Leave a way through.</h3><p>A public building should be useful to the person who is only passing.</p><a href="#memory">Urban memory centre</a></li>
+  </ol>
+</section>
+
+<style>
+#thinking{padding-top:clamp(24px,3vw,48px)}#about{padding-top:clamp(64px,9vw,144px)}
+.think{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,64px);margin-top:clamp(28px,4vw,56px)}
+.think .txt{display:grid;gap:28px;align-content:start}
+.think .txt p{margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,24px)}
+.two img{width:100%;aspect-ratio:9/10;object-fit:cover}
+@media(max-width:860px){.think{grid-template-columns:1fr}}
+</style>
+<section id="thinking" class="pad">
+  <h2>How I think</h2>
+  <div class="think">
+    <figure><img src="uskudar-solid.jpg" alt="Solid and void map of the Mimar Sinan neighbourhood" style="width:100%"><figcaption>Mimar Sinan neighbourhood, Üsküdar, solid and void. From my site analysis.</figcaption></figure>
+    <div class="txt">
+      <div><h3>Walk it</h3><p>In Üsküdar I looked for thresholds: the steep streets where the pace changes and the view opens or closes.</p></div>
+      <div><h3>Map it</h3><p>Solid and void, floors, functions, noise, wind. Each map leaves something out, so I draw several and look for where they disagree.</p></div>
+      <div><h3>Find one image</h3><p>For the museum it was tree rings. An image is useful when it can give a plan and a section at the same time.</p></div>
+      <div><h3>Put people in early</h3><p>Mats, workbenches, a row of seats. A room that cannot be furnished is not a room yet.</p></div>
+      <figure><div class="two"><img src="uskudar-slope.jpg" alt="Kuşoğlu slope"><img src="uskudar-street.jpg" alt="A narrow street in Üsküdar"></div><figcaption>Thresholds marked on site photographs, Üsküdar</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+#about{padding-bottom:clamp(40px,5vw,72px)}
+#about>div{border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:5fr 4fr 3fr;gap:24px clamp(24px,4vw,64px)}
+@media(max-width:860px){#about>div{grid-template-columns:1fr}}
+</style>
+<footer id="about" class="pad">
+  <div>
+    <h3>Yaren Yüzgeç</h3>
+    <p>Architecture student at Yıldız Technical University, Istanbul.</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+</main>
+</body>
+</html>
