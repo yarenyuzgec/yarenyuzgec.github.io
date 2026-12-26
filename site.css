@@ -170,3 +170,5 @@ h2[id]{scroll-margin-top:24px}
 .dz{margin:0}.dz .zoom,.dz img{display:block;width:100%}.dz img{height:auto;background:#fff}
 .ag{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(20px,3vw,48px);align-items:start}.ag>div{display:grid;gap:clamp(20px,3vw,48px)}.ag.two{grid-template-columns:1fr 1fr;padding-top:clamp(20px,3vw,48px)}
 @media(max-width:860px){.ag,.ag.two{grid-template-columns:1fr}}
+.s6{display:grid;gap:clamp(8px,1vw,16px);padding-top:clamp(8px,1vw,16px)}.s6 figure{margin:0}.s6 img{width:100%;height:auto;display:block}.s6+.next{margin-top:0}
+.s1 img[src="wellness-r1.jpg"]{object-position:80% 50%}
