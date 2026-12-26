@@ -194,3 +194,16 @@ h2[id]{scroll-margin-top:24px}
 @media(max-width:860px){.abg{grid-template-columns:1fr}.abg dl{grid-template-columns:6.5em 1fr}}
 
 .ty{color:var(--soft);font-size:clamp(16px,1.2vw,18px);margin-top:4px}.job .ty{margin:0 0 10px}.s1c b{font-weight:600}.next em{display:block;font-style:normal;font-size:clamp(17px,1.4vw,21px);margin-top:4px;opacity:.85}
+
+/* project marks beside the names, readable drawings */
+.s1 h1{display:flex;align-items:center;gap:.24em}.s1 h1 .pm{width:.82em;height:.82em;flex:none}
+.next span{display:flex;align-items:center;gap:.24em}.next span img{width:.8em;height:.8em;flex:none}
+.app .st{display:grid;gap:clamp(48px,6vw,96px)}.app .dz figcaption a{margin-left:14px;white-space:nowrap}
+.dz .zoom{overflow-x:auto}.app .ag.two{align-items:start;margin-top:clamp(28px,3.4vw,56px)}
+@media(max-width:700px){.app .dz:not(.half) .zoom img{width:200vw;max-width:none}.app .ag.two{grid-template-columns:1fr}}
+.app .ag.two img{aspect-ratio:auto;object-fit:contain;height:auto}
+
+.abt{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,4.4vw,72px);align-items:end}.por{display:block;width:100%;height:auto}
+@media(max-width:760px){.abt{grid-template-columns:1fr}.por{max-width:260px}}
+
+.mi{font-size:clamp(20px,2vw,28px);line-height:1.35;max-width:34em;margin-bottom:clamp(36px,4.6vw,72px)}.me{margin:clamp(36px,4.6vw,72px) 0 0}
